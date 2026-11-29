@@ -26,6 +26,11 @@ Warning message:
 In SVAR(x = eq_var, estmethod = "scoring", Amat = amat, Bmat = NULL,  :
   The A-model is just identified. No test possible.
 
+eq_var2<- VAR(VAR_data, p = 2)
+
+SVAR(x = eq_var2, estmethod = "scoring", Amat = amat, Bmat = NULL,
+max.iter = 100, maxls = 1000, conv.crit = 1.0e-8)
+
 ### Source:https://cran.r-project.org/web/packages/vars/refman/vars.html ###
 data(Canada)
 head(Canada)
