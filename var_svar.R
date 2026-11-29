@@ -7,6 +7,24 @@ xm722<- read.csv("xm722.csv", head=TRUE)
 str(xm722)
 attach(xm722)
 library("vars")
+VAR_data <- data.frame(DAAA[25:624], DUS3MT[25:624])
+eq_var<- VAR(VAR_data, p = 1)
+amat <- diag(2)
+diag(amat) <- NA
+amat[2, 1] <- NA
+
+## Estimation method scoring
+SVAR(x = eq_var, estmethod = "scoring", Amat = amat, Bmat = NULL,
+max.iter = 100, maxls = 1000, conv.crit = 1.0e-8) 
+SVAR Estimation Results:
+======================== 
+Estimated A matrix:
+               DAAA.25.624. DUS3MT.25.624.
+DAAA.25.624.          5.014          0.000
+DUS3MT.25.624.       -3.451          2.707
+Warning message:
+In SVAR(x = eq_var, estmethod = "scoring", Amat = amat, Bmat = NULL,  :
+  The A-model is just identified. No test possible.
 
 ### Source:https://cran.r-project.org/web/packages/vars/refman/vars.html ###
 data(Canada)
@@ -29,6 +47,8 @@ amat[4, 1] <- NA
 ## Estimation method scoring
 SVAR(x = var.2c, estmethod = "scoring", Amat = amat, Bmat = NULL,
 max.iter = 100, maxls = 1000, conv.crit = 1.0e-8) 
+
+
 ## Estimation method direct
 SVAR(x = var.2c, estmethod = "direct", Amat = amat, Bmat = NULL,
 hessian = TRUE, method="BFGS")
