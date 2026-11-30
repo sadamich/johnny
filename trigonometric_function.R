@@ -51,6 +51,14 @@ cospi(pi/3)
 [1] -0.9890273
 sinpi(pi/6)
 tanpi(x)
+
+f<- function(x){
+result<- (sin(x))^2+2*sin(x)
+return(result)
+}
+curve(f, -5,5)
+
+
 ### Euler
 exp(*pi) + 1
 f_euler<- function(x){
