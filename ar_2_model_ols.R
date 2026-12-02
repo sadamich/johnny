@@ -14,6 +14,15 @@ d4_1<- D4Y[44:179]
 d4_2<- D4Y[43:178]
 ar_2<- lm(D4Y_61 ~ d4_1+d4_2)
 summary(ar_2)
+
+r0<- function(x1,x2){
+result<- (1 - x2)*sigma/(-x1^2(1+x2))
+return(result)
+}
+
+
+
+
 res<- resid(ar_2)
 summary(res)
 res_sd<- (res - mean(res))/sd(res)
