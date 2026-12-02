@@ -20,6 +20,10 @@ result<- (1 - x2)*sigma/(-x1^2(1+x2))
 return(result)
 }
 
+r1<- function(x1,x2){
+restul<- x1*r0/(1-x2)
+return(result)
+}
 
 
 
