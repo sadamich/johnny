@@ -14,7 +14,7 @@ d4_1<- D4Y[44:179]
 d4_2<- D4Y[43:178]
 ar_2<- lm(D4Y_61 ~ d4_1+d4_2)
 summary(ar_2)
-
+### Korrelationsstruktur ###
 r0<- function(x1,x2){
 result<- (1 - x2)*sigma/(-x1^2(1+x2))
 return(result)
@@ -25,9 +25,12 @@ restul<- x1*r0/(1-x2)
 return(result)
 }
 
-
-
+cor1<- 1.332025/(1- -0.545933)
+[1] 0.8616318
+cor2<- (-0.545933/(1+0.545933)) - 0.545933
+cor2
 res<- resid(ar_2)
+acf(res)
 summary(res)
 res_sd<- (res - mean(res))/sd(res)
 hist(res_sd)
