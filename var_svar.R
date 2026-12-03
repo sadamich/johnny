@@ -27,7 +27,11 @@ In SVAR(x = eq_var, estmethod = "scoring", Amat = amat, Bmat = NULL,  :
   The A-model is just identified. No test possible.
 
 eq_var2<- VAR(VAR_data, p = 2)
-
+amat <- diag(4)
+???
+diag(amat) <- NA
+amat[2, 1] <- NA
+amat[4, 1] <- NA
 SVAR(x = eq_var2, estmethod = "scoring", Amat = amat, Bmat = NULL,
 max.iter = 100, maxls = 1000, conv.crit = 1.0e-8)
 
