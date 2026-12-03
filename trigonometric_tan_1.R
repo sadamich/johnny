@@ -1,3 +1,8 @@
+tan(pi/4)
+[1] 1
+atan(1)
+[1] 0.7853982
+
 
 ### tan inverse ###
 f_tan<- function(x){
