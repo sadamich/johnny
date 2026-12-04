@@ -25,3 +25,12 @@ return(result)
 f(pi/3,pi/4)
 [1] 0.9659258
 
+### sin(2x) ###
+f<- function(x){
+result<- sin(x)*cos(x)+cos(x)*sin(x)
+return(result)
+}
+f(pi/4)
+
+sin(2*pi/4)
+
