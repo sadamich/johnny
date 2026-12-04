@@ -34,3 +34,11 @@ f(pi/4)
 
 sin(2*pi/4)
 
+### tan(2x) ###
+f<- function(x){
+result<- (tan(x)+tan(x))/(1-tan(x)*tan(x))
+return(result)
+}
+f(pi/3)
+
+tan(2*pi/3)
