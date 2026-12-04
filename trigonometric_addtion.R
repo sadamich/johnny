@@ -42,3 +42,20 @@ return(result)
 f(pi/3)
 
 tan(2*pi/3)
+
+### cos(2x) ###
+
+f<- function(x){
+result<- 2*cos(x)^2- 1
+return(result)
+}
+f(pi/3)
+
+f2<- function(x){
+result<- cos(x)^2-sin(x)^2
+return(result)
+}
+f2(pi/3)
+
+cos(2*pi/3)
+
