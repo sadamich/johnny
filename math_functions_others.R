@@ -11,7 +11,7 @@ return(result)
 m1<- maxLik(f1, start=c(0))
 summary(m1)
 curve(f1, -5,5, xlab="x",ylab="f(x)")
-
+### lim f1 ??? ###
 
 f2<- function(x){
 result<- 2/(x+1)-3
@@ -22,6 +22,8 @@ m2<- maxLik(f2, start=c(0))
 summary(m2)
 curve(f2, -5,5, xlab="x",ylab="f(x)")
 
+
+### lim f2 ??? ### 
 f3<- function(x){
 result<- (x-1)/(x-2)
 return(result)
