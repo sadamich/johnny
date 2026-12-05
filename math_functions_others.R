@@ -42,6 +42,7 @@ m4<- maxLik(f4, start=c(0))
 summary(m4)
 curve(f4, -5,5, xlab="x",ylab="f(x)")
 ### lim f4 ??? ###  
+
 f5<- function(x){
 result<- 3/(x+1)
 return(result)
@@ -50,6 +51,8 @@ return(result)
 m5<- maxLik(f5, start=c(0))
 summary(m5)
 curve(f5, -5,5, xlab="x",ylab="f(x)")
+### lim f5 ??? ###
+
 
 f5a<- function(x){
 result<- x-1
@@ -74,6 +77,7 @@ result<- -sqrt(3*x+3)
 return(result)
 }
 curve(f6a, -5,5, xlab="x",ylab="f(x)")
+### lim f6a ??? ### 
 
 f7<- function(x){
 result<- sqrt(2*x+2)
