@@ -84,6 +84,8 @@ result<- sqrt(2*x+2)
 return(result)
 }
 curve(f7, -5,10, xlab="x",ylab="f(x)")
+### lim f7 ??? ###
+
 f7a<- function(x){
 result<- x-3
 return(result)
@@ -95,6 +97,8 @@ result<- -sqrt(x+1)
 return(result)
 }
 curve(f8, -5,5, xlab="x",ylab="f(x)")
+### lim f8 ??? ###
+
 f8a<- function(x){
 result<- x-1
 return(result)
