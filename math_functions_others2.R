@@ -32,3 +32,4 @@ result<- -2*x^2
 return(result)
 }
 curve(f4, -5,5, xlab="x",ylab="f(x)")
+### lim f4 = 0 ###
