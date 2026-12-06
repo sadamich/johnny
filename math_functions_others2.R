@@ -1,3 +1,4 @@
+
 f1<- function(x){
 result<- sqrt(8*x)
 return(result)
@@ -9,11 +10,14 @@ result<- -sqrt(8*x)
 return(result)
 }
 curve(f1a, -1,5, xlab="x",ylab="f(x)", add=TRUE, col="red")
+### lim f1 ??? ###
+
 f2<- function(x){
 result<- -sqrt(4*x)
 return(result)
 }
 curve(f2, -5,5, xlab="x",ylab="f(x)")
+### lim f2 ??? ###
 
 f3<- function(x){
 result<- x^2/4
