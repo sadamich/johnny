@@ -24,6 +24,8 @@ result<- x^2/4
 return(result)
 }
 curve(f3, -5,5, xlab="x",ylab="f(x)")
+### lim f3 = 0 ###
+
 
 f4<- function(x){
 result<- -2*x^2
