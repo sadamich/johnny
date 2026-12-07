@@ -7,6 +7,25 @@ return(result)
 
 a_dif(8,3,4)
 
+a_dif(8,36,-4)
+
+a_dif(11,50,-3)
+
+
+s_dif<- function(x, a1, az){
+result<- 1/2*x*(a1+az)
+return(result)
+}
+
+s_dif(10,2,10)
+
+s2_dif<- function(x,a1,d){
+result<- 0.5*x*((2*a1)+((x-1)*d))
+return(result)
+}
+s2_dif(17,50,-3)
+
+s2_dif(15,10,-4)
 
 
 b_geo<- function(x,a,r){
