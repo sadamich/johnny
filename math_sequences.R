@@ -34,3 +34,14 @@ return(result)
 }
 
 b_geo(7,6,2)
+
+
+s_geo<- function(x, a1, r){
+result<- (a1*(1 - r^x))/(1 - r)
+return(result)
+}
+s_geo(3,1,2)
+s_geo(3,4,2)
+
+s_geo(3,7/3,-2)
+s_geo(3,28/3,-2)
