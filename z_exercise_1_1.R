@@ -9,6 +9,16 @@ cor <= | 1 |
 inner product
 Cauchy Schwarz
 
+b) the invariance, the transformation
+
+x<- c(1,2,3,4,5)
+y<- c(1,2,3,4,5)
+cor(x,y)
+[1] 1
+X<- x +2
+Y<- 2*y +1 
+cor(X,Y)
+[1] 1
 
 
 
