@@ -28,5 +28,16 @@ cor(X2,Y2)
 [1] 0.9935334
 
 
+d) the linear transformation
+
+v<- c(1,2,3,4,5)
+w<- 2*v +1
+w2<- -2*v + 1
+cor(v,w)
+[1] 1
+cor(v,w2)
+[1] -1
+
+
 
 
