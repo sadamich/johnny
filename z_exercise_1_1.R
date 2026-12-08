@@ -20,6 +20,13 @@ Y<- 2*y +1
 cor(X,Y)
 [1] 1
 
+c)  the not invariance <- Non linear transformation
+
+X2<- x*2
+Y2<- sqrt(y)
+cor(X2,Y2)
+[1] 0.9935334
+
 
 
 
