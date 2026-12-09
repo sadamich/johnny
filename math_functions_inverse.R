@@ -20,3 +20,10 @@ log(1)
 
 curve(exp(x), -1,3)
 curve(log(x),-1,3, add=TRUE,col="red")
+
+### z = inverse(z) ###
+z<- function(x){
+result<- (x+1)/(x-1)
+return(result)
+}
+curve(z, -10,10)
