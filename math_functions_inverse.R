@@ -22,6 +22,8 @@ curve(exp(x), -1,3)
 curve(log(x),-1,3, add=TRUE,col="red")
 
 ### z = inverse(z) ###
+https://de.wikipedia.org/wiki/Umkehrfunktion
+https://de.wikipedia.org/wiki/Identische_Abbildung
 z<- function(x){
 result<- (x+1)/(x-1)
 return(result)
