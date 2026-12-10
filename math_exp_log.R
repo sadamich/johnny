@@ -41,3 +41,7 @@ f3<- function(x)
 curve(f3, -5,5)
 f3(1)
 [1] 2.718146
+
+### Log base = 2, 10, 
+log2(16)
+log10(0.1)
