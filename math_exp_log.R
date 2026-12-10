@@ -47,3 +47,5 @@ log2(16)
 log10(0.1)
 log(3, base = 1/3)
 log(2^(4/3), base=2)
+### Transformation of base ###
+(log2(3)+log(9, base=4))*(log(4,base=3)+log(2,base=9))
