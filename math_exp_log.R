@@ -45,3 +45,5 @@ f3(1)
 ### Log base = 2, 10, 
 log2(16)
 log10(0.1)
+log(3, base = 1/3)
+log(2^(4/3), base=2)
