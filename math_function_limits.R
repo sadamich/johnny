@@ -1,4 +1,9 @@
-
+### lim = 0 ###
+f0<- function(x){
+result<- 1/x
+return(result)
+}
+curve(f0, -10,10)
 
 f1<- function(x){
 result<- (x^2-1)/(x-1)
