@@ -5,6 +5,21 @@ return(result)
 }
 curve(f0, -10,10)
 
+f0a<- function(x){
+result<- 1/sqrt(x)
+return(result)
+}
+curve(f0a, 0,10)
+
+g<- function(x){
+result<- (4*x - 1)/(x^2+3)
+return(result)
+}
+curve(g, -20,20)
+
+
+
+
 f1<- function(x){
 result<- (x^2-1)/(x-1)
 return(result)
