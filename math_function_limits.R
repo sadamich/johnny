@@ -17,7 +17,12 @@ return(result)
 }
 curve(g, -20,20)
 
-
+### lim not = 0 ###
+h<- function(x){
+result<- (sqrt(x^2 - x) - x)
+return(result)
+}
+curve(h, -20,20)
 
 
 f1<- function(x){
