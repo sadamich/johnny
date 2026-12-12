@@ -37,6 +37,25 @@ return(result)
 }
 curve(m2, -5,10)
 
+
+p<- function(x){
+result<- (1 -5^x)/(1 +5^x)
+return(result)
+}
+curve(p, -50,50)
+
+p2<- function(x){
+result<- (1 -0.2^x)/(1 +0.2^x)
+return(result)
+}
+curve(p2, -50,50)
+
+p3<- function(x){
+result<- (1 - (-3)^x)/(1 + (-3)^x)
+return(result)
+}
+curve(p3, -50,50)
+
 f1<- function(x){
 result<- (x^2-1)/(x-1)
 return(result)
