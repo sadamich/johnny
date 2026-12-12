@@ -25,6 +25,17 @@ return(result)
 }
 curve(h, -20,20)
 
+m<- function(x){
+result<- (5^x - 2^x)/(5^x + 2^x)
+return(result)
+}
+curve(m, -5,20)
+
+m2<- function(x){
+result<- 3^(x-1)/(3^x -2^x)
+return(result)
+}
+curve(m2, -5,10)
 
 f1<- function(x){
 result<- (x^2-1)/(x-1)
