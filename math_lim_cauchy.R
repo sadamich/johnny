@@ -1,4 +1,8 @@
 https://de.wikipedia.org/wiki/Cauchy-Folge
+https://de.wikipedia.org/wiki/Archimedisches_Axiom
+https://de.wikipedia.org/wiki/Monotone_Zahlenfolge
+https://de.wikipedia.org/wiki/Satz_von_Bolzano-Weierstra%C3%9F
+
 ### Cauchy Folge von sqer (2) 
 1
 (1/2) + 1
