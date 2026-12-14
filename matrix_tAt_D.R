@@ -1,3 +1,5 @@
+https://de.wikipedia.org/wiki/Peano-Kurve
+
 A<- matrix(c(1,-1,-1,3), nrow=2,ncol=2)
 x<- c(3,4)
 y<- c(1,1)
