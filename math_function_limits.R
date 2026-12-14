@@ -1,3 +1,4 @@
+https://de.wikipedia.org/wiki/Grenzwert_(Folge)
 ### lim = 0 ###
 f0<- function(x){
 result<- 1/x
