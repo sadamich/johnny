@@ -2,6 +2,7 @@
 ### angewandte Statistik, Pearson                                           ###
 ### Quelle: https://www.pearson.de/r-9783868942507                          ###
 ### Seite 105 Logische Operationen
+https://de.wikipedia.org/wiki/Zermelo-Fraenkel-Mengenlehre
 
 ### Mengentheorie : the set theory
 A<- c(1,2,3,6)
@@ -23,23 +24,14 @@ D<- A+B
 
 D <= 20
 A==B
-
 A<=B
-
 A | B
-
 A >= B
-
 !B
-
-
-
-
-
-
 
 https://de.wikipedia.org/wiki/Abgeschlossene_Menge
 https://de.wikipedia.org/wiki/Beschr%C3%A4nkte_Menge
 https://de.wikipedia.org/wiki/Offene_Menge
 Einheitsintervall 
 [0,1]⊂R{\displaystyle [0,1]\subset \mathbb {R} } 
+
