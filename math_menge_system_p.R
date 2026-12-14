@@ -4,9 +4,17 @@ https://de.wikipedia.org/wiki/Potenzmenge
 https://de.wikipedia.org/wiki/%CE%A3-Algebra
 https://de.wikipedia.org/wiki/Dynkin-System
 
+https://de.wikipedia.org/wiki/Topologie_(Mathematik)
 https://de.wikipedia.org/wiki/Cantor-Menge
+https://de.wikipedia.org/wiki/Hausdorff-Raum
+https://de.wikipedia.org/wiki/Satz_von_Poincar%C3%A9-Hopf
+
 https://de.wikipedia.org/wiki/Beschr%C3%A4nkte_Menge
 https://de.wikipedia.org/wiki/Abgeschlossene_Menge
+
+
+
+
 
 menge1<- list(A=c(1,2,3,4,5,6), B=c(1,3,5),C=c(2,4,6))
 plot(venn(menge1))
