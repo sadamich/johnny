@@ -1,4 +1,15 @@
+### exp and log ###
+a<- function(x){
+result<- log(1+x)/x
+return(result)
+}
+curve(a,-5,5)
 
+b<- function(x){
+result<- (exp(x)-1)/x
+return(result)
+}
+curve(b,-5,5)
 
 ### base = 2
 f_2<- function(x){
