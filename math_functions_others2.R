@@ -10,7 +10,8 @@ result<- -sqrt(8*x)
 return(result)
 }
 curve(f1a, -1,5, xlab="x",ylab="f(x)", add=TRUE, col="red")
-### lim f1 ??? ###
+### lim f1 ###
+d y/ d x = 2 / y 
 
 f2<- function(x){
 result<- -sqrt(4*x)
