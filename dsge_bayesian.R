@@ -4,6 +4,8 @@ install.packages("dsge")
 library(dsge)
 https://cran.r-project.org/web/packages/dsge/vignettes/introduction.html
 
+https://de.wikipedia.org/wiki/Bayessche_Statistik
+
 my_priors <- list(
   beta  = prior("beta", shape1 = 95, shape2 = 5),
   kappa = prior("beta", shape1 = 30, shape2 = 70),
