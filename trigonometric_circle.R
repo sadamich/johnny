@@ -1,3 +1,7 @@
+https://de.wikipedia.org/wiki/Kreis
+https://de.wikipedia.org/wiki/Inkreis
+https://de.wikipedia.org/wiki/Umkreis
+https://de.wikipedia.org/wiki/Dreisatz
 ### Sin Satz
 a/sin(A) = b/sin(B) = c/sin(C)=2R
 
