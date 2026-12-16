@@ -1,3 +1,4 @@
+https://de.wikipedia.org/wiki/Normalenvektor
 ### 1 ###
 AB+BD+CA=CD
 (CA+AB)+BD
