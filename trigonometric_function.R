@@ -1,3 +1,4 @@
+https://de.wikipedia.org/wiki/Trigonometrische_Funktion
 ### Trigonometric function ###
 curve(sin(x), -6*pi,6*pi)
 curve(cos(x), -6*pi,6*pi , add= TRUE, col="red")
