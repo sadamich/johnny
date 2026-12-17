@@ -10,6 +10,10 @@ unabhängig entsteht. Warum kann die Mathematik trotzdem das Naturphänomen
 so gut beschreiben?
 https://de.wikipedia.org/wiki/Vis_viva
 
+
+https://de.wikipedia.org/wiki/Thermische_Zustandsgleichung_idealer_Gase
+https://de.wikipedia.org/wiki/Induktivit%C3%A4t
+https://de.wikipedia.org/wiki/Stringtheorie#Superstringtheorie
 a<- sum(1 - 1/3 + 1/5 - 1/7 + 1/9)
 a
 [1] 0.8349206
