@@ -2,7 +2,13 @@ https://de.wikipedia.org/wiki/Pierre-Simon_Laplace
 https://de.wikipedia.org/wiki/Leibniz-Reihe
 
 https://de.wikipedia.org/wiki/Newtonsche_Gesetze
+https://de.wikipedia.org/wiki/Riemannsche_Mannigfaltigkeit
 https://de.wikipedia.org/wiki/Albert_Einstein
+
+Mathematik ist die abstrakte Schöpfung des Denkens, das von der Empirie
+unabhängig entsteht. Warum kann die Mathematik trotzdem das Naturphänomen
+so gut beschreiben?
+https://de.wikipedia.org/wiki/Vis_viva
 
 a<- sum(1 - 1/3 + 1/5 - 1/7 + 1/9)
 a
