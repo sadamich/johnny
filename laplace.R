@@ -1,5 +1,9 @@
 https://de.wikipedia.org/wiki/Pierre-Simon_Laplace
 https://de.wikipedia.org/wiki/Leibniz-Reihe
+
+https://de.wikipedia.org/wiki/Newtonsche_Gesetze
+https://de.wikipedia.org/wiki/Albert_Einstein
+
 a<- sum(1 - 1/3 + 1/5 - 1/7 + 1/9)
 a
 [1] 0.8349206
