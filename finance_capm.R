@@ -2,6 +2,13 @@
 ### Herman K. van Dijk (2004).Econometric Methods with Applications in     ###
 ### Business and Economics. Oxford University Press                        ###
 ### https://global.oup.com/booksites/content/0199268010/                   ###
+https://www.bundesbank.de/resource/blob/693452/be1c527c9b862139c54f849c16819b51/472B63F073F071307366337C94F8C870/2017-10-natuerlicher-zins-data.pdf
+https://www.ecb.europa.eu/press/research-publications/working-papers/html/index.en.html
+https://data.ecb.europa.eu/
+https://www.federalreserve.gov/default.htm
+https://genesis.destatis.de/datenbank/online/
+
+
 xm404<- read.csv("xm404.csv", header = TRUE)
 attach(xm404)
 str(xm404)
