@@ -6,7 +6,7 @@
 ### R. Hatzinger, K. Hornik, H. Nagel, M.J.Maier (2014), R Einführung durch ###
 ### angewandte Statistik, Pearson                                           ###
 ### Quelle: https://www.pearson.de/r-9783868942507                          ###
-
+https://pages.stern.nyu.edu/~wgreene/
 xm101<- read.csv("xm101.csv", header=TRUE)
 str(xm101)
 attach(xm101)
