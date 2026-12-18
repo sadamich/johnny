@@ -7,3 +7,12 @@ r
 rr<- sum(card*color[,1]*color[,2])
 rr
 rr/r
+
+
+prior distribution
+posterior distribution
+posterior density function
+Marginal posterior density 
+prior probability
+posterior probability
+conjugate prior distribution
