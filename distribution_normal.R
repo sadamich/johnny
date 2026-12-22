@@ -137,6 +137,26 @@ erfc <- function(x) 2 * pnorm(x * sqrt(2), lower = FALSE)
 ## and the inverses
 erfinv <- function (x) qnorm((1 + x)/2)/sqrt(2)
 erfcinv <- function (x) qnorm(x/2, lower = FALSE)/sqrt(2)
+##
 
+### Kamatani / Kumaki (p.55) ###
+n<- 1e5
+RNGkind(normal.kind = 'default')
+microbenchmark(A<- rnorm(n), times=100)
+RNGkind(normal.kind= 'Box-Muller')
+microbenchmark(B <- rnorm(n), times=100)
 
-
+### Rejection sampling : Kamatani / Kumaki (p.62) ###
+R<- sqrt(2*pi)*exp(-1/2)
+dnormr<- function(n){
+z<- numeric(n)
+for(i in 1:n){
+u<- runif(1);y<- tan(pi*runif(1));
+while(R*u > dnorm(y)/dcauchy(y)){
+u<- runif(1);y<- tan(pi*runif(1));
+}
+z[i]<- y
+}
+return(z)
+}
+dnormr(3)
