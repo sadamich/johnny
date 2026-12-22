@@ -28,10 +28,6 @@ dunif(u) == 1
 
 var(runif(10000))  #- ~ = 1/12 = .08333
 
-
-
-
-
 Zum Nachdenken der Anwendbarkeit der Gleichverteilung 
 ### R. Hatzinger, K. Hornik, H. Nagel, M.J.Maier (2014), R Einführung durch ###
 ### angewandte Statistik, Pearson                                           ###
@@ -71,3 +67,9 @@ chisq.test(table(wtag))
 whaelfte <- ifelse(wtag %in% c("SA", "SO", "MO", "DI"), "SA-DI", "MI-FR")
 table(whaelfte)
 chisq.test(table(whaelfte))
+
+set.seed(1)
+u<- runif(1000)
+ks.test(u, punif)
+?Random
+RNGkind()
