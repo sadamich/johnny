@@ -1,6 +1,4 @@
 https://search.r-project.org/R/refmans/stats/html/Poisson.html
-
-
 Usage
 dpois(x, lambda, log = FALSE)
 ppois(q, lambda, lower.tail = TRUE, log.p = FALSE)
@@ -28,3 +26,26 @@ plot(x, pbinom(x, 100, 0.01), type = "s", ylab = "F(x)",
 stopifnot(identical(dpois(0,0), 1),
 	  identical(ppois(0,0), 1),
 	  identical(qpois(1,0), 0))
+
+### Kumatani / Komaki : random variable (p.49) 
+lambda<- 2
+rpoisf<- function(n, lambda){
+c<- exp(-lambda)
+res<- numeric(n)
+for (i in 1:n){
+x<- 0
+q<- c
+F<- c
+u<- runif(1)
+while(u> F){
+x<- x +1
+F<- F +q*lambda/x
+}
+res[i]<- x
+}
+return(res)
+}
+n<- 100
+microbenchmark(A <- rpoisf(n,lambda), times =100)
+
+microbenchmark(B <- rpois(n,lambda), times=100)
