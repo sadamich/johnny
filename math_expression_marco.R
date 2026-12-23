@@ -1,3 +1,15 @@
+https://en.wikipedia.org/wiki/New_Keynesian_economics
+https://users.ox.ac.uk/~econ0628/Lecture_6.pdf
+https://en.wikipedia.org/wiki/Ramsey_problem
+https://de.wikipedia.org/wiki/IS-Funktion
+https://de.wikipedia.org/wiki/IS-LM-Modell
+https://de.wikipedia.org/wiki/Engelsches_Gesetz
+https://www.bundesbank.de/resource/blob/989080/a5c2143d2bc6bfb6fd7e3e8c4fd79a8d/472B63F073F071307366337C94F8C870/2026-02-09-dkp-04-data.pdf
+https://de.wikipedia.org/wiki/Joseph_Schumpeter#Theorie_der_wirtschaftlichen_Entwicklung
+https://www.nber.org/papers/w13041
+https://www.oliverpfaeuti.com/website/BHANK_PfaeutiSeyrich.pdf
+https://en.wikipedia.org/wiki/Robert_F._Engle
+https://de.wikipedia.org/wiki/It%C5%8D-Formel
 help("plotmath")
 ### ein neues Blatt, a new sheet
 plot.new(); plot.window(c(0,4), c(15,1))
