@@ -1,4 +1,9 @@
 https://de.wikipedia.org/wiki/Normalenvektor
+x<- c(1,0)
+y<- c(0,1)
+x*y
+
+
 ### 1 ###
 AB+BD+CA=CD
 (CA+AB)+BD
