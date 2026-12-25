@@ -2,8 +2,12 @@ https://de.wikipedia.org/wiki/Normalenvektor
 x<- c(1,0)
 y<- c(0,1)
 x*y
-
-
+[1] 0 0
+x<- c(1,0,0)
+y<- c(0,1,0)
+z<- c(0,0,1)
+x*y*z
+[1] 0 0 0
 ### 1 ###
 AB+BD+CA=CD
 (CA+AB)+BD
