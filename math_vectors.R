@@ -22,6 +22,9 @@ x*y
 [1] 0.8660254
 cos(pi/6)
 [1] 0.8660254
+### Cauchy Schwarz 
+ x*y < sqrt(3/4)*sqrt(3/4+1/4)
+[1] TRUE TRUE
 
 x<- c(1, 0)
 y<- c(1, 1)
@@ -31,7 +34,9 @@ x*y
 [1] 0.7071068
 cos(pi/4)
 [1] 0.7071068
-
+### Cauchy Schwarz
+1< (sqrt(1)*sqrt(1+1))
+[1] TRUE
 
 x<- c(1/2, 0)
 y<- c(1/2, sqrt(3)/2)
@@ -41,8 +46,9 @@ x*y
 [1] 0.5
 cos(pi/3)
 [1] 0.5
-
-
+### Cauchy Schwarz 
+0.25<(sqrt(1/4)*sqrt(1/4+3/4))
+[1] TRUE
 
 ### 1 ###
 AB+BD+CA=CD
