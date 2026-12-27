@@ -17,3 +17,10 @@ theta <- prop[i]
 theta[i] <- theta
 }
 
+data.fr <- data.frame(x = 1: M, theta = theta_vec)
+index <- (1:M)[diff(theta_vec)==0]
+datar.fr <- data.frame(x = index, theta = theta_vec[index])
+
+ggplot(data.fr, aes(x = x, y= theta))+geom_line(col=blue)+
+      geom_point(aes(x=x, y=theta), data=datar.fr, col=black, size=2, alpha=0.5)+
+       theme_bw()
