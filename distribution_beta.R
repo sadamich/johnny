@@ -1,4 +1,5 @@
 ### Kamatani / Kumaki (p.21) ###
+### Credible interval ###
 c(qbeta(0.025, shape1=110313, shape2=105288), qbeta(0.975, shape1 = 110313,
    shape2=105288))
 pbeta(0.5, 110313,105288)
