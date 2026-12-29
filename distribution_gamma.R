@@ -22,6 +22,14 @@ pgamma(.Machine$double.xmin, 0.001)
 pgamma(5e-324, 0.001)  # on most machines 5e-324 is the smallest
                        # representable non-zero number
 table(rgamma(1e4, 0.001) == 0)/1e4
+
+help("gamma")
+g<- function(x){
+result<- gamma(x)
+return(result)
+}
+curve(g, -3, 5)
+
 ### Kamatani / Kumaki (p.15) ###
 library(ggplot2)
 data<- c(3,2,2,4,4,6,4,5)
