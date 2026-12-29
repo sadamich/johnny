@@ -1,7 +1,6 @@
 https://search.r-project.org/R/refmans/stats/html/Exponential.html
 https://de.wikipedia.org/wiki/Exponentialverteilung
 
-
 Usage
 dexp(x, rate = 1, log = FALSE)
 pexp(q, rate = 1, lower.tail = TRUE, log.p = FALSE)
@@ -14,6 +13,13 @@ dexp(1)
 [1] 0.3678794
 exp(-1)
 [1] 0.3678794
+
+curve(dexp(x, rate=2), -3,5)
+f<- function(x){
+result<- 2*exp(-2*x)
+return(result)
+}
+curve(f, 0,5)
 
 ## a fast way to generate *sorted*  U[0,1]  random numbers:
 rsunif <- function(n) { n1 <- n+1
