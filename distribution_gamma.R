@@ -33,6 +33,7 @@ curve(g, -3, 5)
 ### Kamatani / Kumaki (p.15) ###
 library(ggplot2)
 data<- c(3,2,2,4,4,6,4,5)
+### Posterior density function 
 ggplot(data.frame(x = c(2,5)), aes(x))+
   stat_function(fun=dgamma,args=list(shape = 1+sum(data),rate=1+length(data)))
   + theme_bw()    
