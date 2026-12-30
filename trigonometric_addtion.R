@@ -44,7 +44,6 @@ f(pi/3)
 tan(2*pi/3)
 
 ### cos(2x) ###
-
 f<- function(x){
 result<- 2*cos(x)^2- 1
 return(result)
@@ -59,3 +58,32 @@ f2(pi/3)
 
 cos(2*pi/3)
 
+asin(1/2)
+sin(0)
+
+### Composition of asin and acos  : pi/2  (Saito p.47)   
+t<- function(x){
+result<- atan(x)+atan(1/x)
+return(result)
+}
+curve(t, -5,5)
+t(2)
+[1] 1.570796
+
+f<- function(x){
+result<- asin(x)+acos(x)
+return(result)
+}
+curve(f, -5,5)
+f(0)
+[1] 1.570796
+pi/2
+[1] 1.570796
+
+atan(1/2)+atan(1/3)
+[1] 0.7853982
+pi/4
+[1] 0.7853982
+
+sin(1/2*acos(1/2))
+[1] 0.5
