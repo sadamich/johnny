@@ -13,3 +13,9 @@ hist(x)
 set.seed(33)
 y<- rcauchy(100, 0,1)
 hist(y)
+
+f<- function(x){
+result<- 1/(pi*(1+x^2))
+return(result)
+}
+curve(f, -5,5)
