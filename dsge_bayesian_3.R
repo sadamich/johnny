@@ -1,3 +1,5 @@
+### Bayes : Introduction : Kamatani / Kumaki (p.9) ###
+
 color<- matrix(c(rep(0:1, each=3),rep(0:1,3)),ncol=2)
 color
 card<- rmultinom(1,10000, prob=rep(1/6,6))
