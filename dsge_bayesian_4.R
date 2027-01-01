@@ -1,3 +1,4 @@
+### Bayes : Introduction : Kamatani / Kumaki (p.31) ###
 data("ToothGrowth")
 x<- ToothGrowth$len
 y<- ToothGrowth$supp
@@ -17,6 +18,8 @@ q<- 1/(1+ sqrt(1 + n1 + n2)/ ((1+ n1) * (1+n2)) * exp(-(sum(x^2)/(1+n1+n2)
     - sum(x1^2)/(1+n1)-sum(x2^2)/(1+n2))/(2*sd^2)))
 log10(q/(1-q))   # Bayes Factor 
 
+
+### Bayes : Introduction : Kamatani / Kumaki (p.35) ###
 data(airquality)
 airquality
 x<- airquality$Solar.R[is.na(airquality$Solar.R)+is.na(airquality$Ozone)==0]
