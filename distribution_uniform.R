@@ -1,11 +1,9 @@
 https://search.r-project.org/R/refmans/stats/html/Uniform.html
-
 Usage
 dunif(x, min = 0, max = 1, log = FALSE)
 punif(q, min = 0, max = 1, lower.tail = TRUE, log.p = FALSE)
 qunif(p, min = 0, max = 1, lower.tail = TRUE, log.p = FALSE)
 runif(n, min = 0, max = 1)
-
 set.seed(27)
 u <- runif(20)
 u
@@ -68,8 +66,25 @@ whaelfte <- ifelse(wtag %in% c("SA", "SO", "MO", "DI"), "SA-DI", "MI-FR")
 table(whaelfte)
 chisq.test(table(whaelfte))
 
+### Random number : Kamatani / Kumaki (p.39) ###
 set.seed(1)
 u<- runif(1000)
+hist(u)
 ks.test(u, punif)
 ?Random
 RNGkind()
+
+### RANDU method (p.42) 
+x<- numeric(1e2)
+y<- 1234
+
+n<- 2^31 - 1
+a<- 65639
+b<- 0
+
+for(i in 1:length(x)){
+y<- (a*y+b)%% n
+x[i]<- y /n
+}
+
+x[1:3]
