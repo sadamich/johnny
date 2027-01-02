@@ -86,3 +86,16 @@ return(result)
 curve(g, -5,5)
 g(10000)
 [1] 0.9990794
+
+### sin cos  f''(x)+f(x) ###
+f<- function(x){
+result<- sin(x)+cos(x)
+return(result)
+}
+curve(f, -5,5)
+
+g<- function(x){
+result<- -sin(x)+sin(x)
+return(result)
+}
+curve(g, -5,5)
