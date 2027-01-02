@@ -69,3 +69,20 @@ return(result)
 m<- maxLik(f_euler, start= pi)????
 summary(m)
 curve(f_euler, -5,5, xlab="x",ylab="f(x)_m")
+
+### de L'Hospital   ###
+f<- function(x){
+result<- (tan(x)-sin(x))/x^3
+return(result)
+}
+curve(f, -5,5)
+f(0.0001)
+[1] 0.5
+
+g<- function(x){
+result<- (pi/2 - atan(x))^(1/x)
+return(result)
+}
+curve(g, -5,5)
+g(10000)
+[1] 0.9990794
